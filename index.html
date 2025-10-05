@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Excellence AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Personal Excellence AI Assistant</h1>
+            <div class="current-time" id="currentTime"></div>
+        </header>
+
+        <main>
+            <!-- Daily Routine Section -->
+            <section class="routine-section">
+                <h2>📅 Today's Routine</h2>
+                <div class="routine-checklist">
+                    <div class="routine-item" data-time="06:00">
+                        <input type="checkbox" id="wake">
+                        <label for="wake">⏰ Wake up at 6:00 AM</label>
+                    </div>
+                    <div class="routine-item" data-time="06:15">
+                        <input type="checkbox" id="pray">
+                        <label for="pray">🙏 Prayer & Bible Reading</label>
+                    </div>
+                    <div class="routine-item" data-time="06:45">
+                        <input type="checkbox" id="shower">
+                        <label for="shower">🚿 Shower & Get Ready</label>
+                    </div>
+                    <div class="routine-item" data-time="07:00">
+                        <input type="checkbox" id="exercise">
+                        <label for="exercise">💪 Exercise (30 mins)</label>
+                    </div>
+                    <div class="routine-item" data-time="07:30">
+                        <input type="checkbox" id="breakfast">
+                        <label for="breakfast">🥗 Healthy Breakfast</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Goals Section -->
+            <section class="goals-section">
+                <h2>🎯 Goals & Plans</h2>
+                <div class="goals-container">
+                    <div class="goal-card">
+                        <h3>Long-term Goals</h3>
+                        <textarea id="longTermGoals" placeholder="Enter your long-term goals..."></textarea>
+                    </div>
+                    <div class="goal-card">
+                        <h3>This Week's Focus</h3>
+                        <textarea id="weeklyGoals" placeholder="What are you focusing on this week?"></textarea>
+                    </div>
+                    <div class="goal-card">
+                        <h3>Today's Priorities</h3>
+                        <textarea id="dailyGoals" placeholder="What are your top 3 priorities today?"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Income Tracking Section -->
+            <section class="income-section">
+                <h2>💰 Income Multiplication Tracker</h2>
+                <div class="income-container">
+                    <div class="income-streams">
+                        <h3>Income Streams</h3>
+                        <div id="incomeStreams">
+                            <div class="income-stream">
+                                <input type="text" placeholder="Income source name">
+                                <input type="number" placeholder="Monthly amount">
+                                <button onclick="addIncomeStream()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="income-analysis">
+                        <h3>Monthly Income Analysis</h3>
+                        <div class="income-total">Total: $<span id="totalIncome">0</span></div>
+                        <div class="income-goal">Goal: $<input type="number" id="incomeGoal" placeholder="Monthly goal">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Tracking -->
+            <section class="progress-section">
+                <h2>📊 Excellence Journey</h2>
+                <div class="progress-container">
+                    <div class="progress-card">
+                        <h3>Daily Score</h3>
+                        <div class="score-display" id="dailyScore">0%</div>
+                        <div class="score-bar">
+                            <div class="score-fill" id="scoreFill"></div>
+                        </div>
+                    </div>
+                    <div class="progress-notes">
+                        <h3>Today's Reflection</h3>
+                        <textarea id="dailyReflection"
+                            placeholder="How did today go? What can you improve tomorrow?"></textarea>
+                        <button onclick="saveProgress()">Save Progress</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
