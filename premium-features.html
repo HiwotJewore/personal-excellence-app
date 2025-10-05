@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Excellence AI - Premium Features</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        .popular {
+            border: 3px solid #ffd700;
+            transform: scale(1.05);
+        }
+        .popular::before {
+            content: "MOST POPULAR";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ffd700;
+            color: #333;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        .price {
+            font-size: 3em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 20px 0;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .features li:before {
+            content: "✅ ";
+            color: #48bb78;
+            font-weight: bold;
+        }
+        .btn {
+            background: #667eea;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+        .testimonials {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+        .testimonial {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f7fafc;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌟 Personal Excellence AI Assistant</h1>
+            <h2>Unlock Your Full Potential</h2>
+            <p>Join thousands who are transforming their lives daily</p>
+        </div>
+
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <h3>Free Version</h3>
+                <div class="price">$0</div>
+                <ul class="features">
+                    <li>Basic morning routine (5 items)</li>
+                    <li>Simple goal tracking</li>
+                    <li>Daily score calculation</li>
+                    <li>Basic notifications</li>
+                    <li>3 income streams max</li>
+                </ul>
+                <a href="#" class="btn">Get Started Free</a>
+            </div>
+
+            <div class="pricing-card popular">
+                <h3>Premium Monthly</h3>
+                <div class="price">$9.99</div>
+                <ul class="features">
+                    <li>Unlimited custom routines</li>
+                    <li>Advanced analytics & reports</li>
+                    <li>Unlimited income streams</li>
+                    <li>Custom notification times</li>
+                    <li>Vision board (unlimited images)</li>
+                    <li>PDF progress reports</li>
+                    <li>Priority support</li>
+                    <li>Weekly coaching emails</li>
+                </ul>
+                <a href="#" class="btn">Start Premium Trial</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Premium Yearly</h3>
+                <div class="price">$99</div>
+                <p style="color: #48bb78; font-weight: bold;">Save $20!</p>
+                <ul class="features">
+                    <li>Everything in Monthly</li>
+                    <li>Exclusive masterclass access</li>
+                    <li>1-on-1 monthly coaching call</li>
+                    <li>Custom habit builder</li>
+                    <li>Advanced goal templates</li>
+                    <li>Community access</li>
+                    <li>Lifetime updates</li>
+                </ul>
+                <a href="#" class="btn">Get Best Value</a>
+            </div>
+        </div>
+
+        <div class="testimonials">
+            <h2 style="text-align: center; margin-bottom: 30px;">Success Stories</h2>
+            
+            <div class="testimonial">
+                <p>"This app changed my life! I went from struggling to wake up to having the most productive mornings ever. My income increased by 40% in just 3 months!"</p>
+                <strong>- Sarah M., Entrepreneur</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>"The vision board feature is incredible. Seeing my goals every day kept me motivated. I finally launched my business and hit my first $10K month!"</p>
+                <strong>- Marcus T., Business Owner</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>"As a life coach, I use the white-label version with all my clients. It's transformed how I deliver results. My client retention is now 95%!"</p>
+                <strong>- Jennifer L., Life Coach</strong>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -13,7 +13,15 @@
 <body>
     <div class="container">
         <header>
-            <h1>🌟 Personal Excellence AI Assistant</h1>
+            <div class="profile-section">
+                <div class="profile-image" id="profileImage" onclick="uploadProfileImage()">
+                    <span>📸 Add Photo</span>
+                </div>
+                <div class="profile-info">
+                    <h1>🌟 Personal Excellence AI Assistant</h1>
+                    <input type="text" id="userName" placeholder="Enter your name" class="name-input">
+                </div>
+            </div>
             <div class="current-time" id="currentTime"></div>
         </header>
 
@@ -82,6 +90,23 @@
                         <h3>Monthly Income Analysis</h3>
                         <div class="income-total">Total: $<span id="totalIncome">0</span></div>
                         <div class="income-goal">Goal: $<input type="number" id="incomeGoal" placeholder="Monthly goal">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vision Board Section -->
+            <section class="vision-section">
+                <h2>🎯 Vision Board</h2>
+                <div class="vision-container">
+                    <div class="vision-upload">
+                        <input type="file" id="visionUpload" accept="image/*" multiple style="display: none;"
+                            onchange="addVisionImages()">
+                        <button onclick="document.getElementById('visionUpload').click()">📷 Add Vision Images</button>
+                    </div>
+                    <div class="vision-gallery" id="visionGallery">
+                        <div class="vision-placeholder">
+                            <p>Upload images of your dreams, goals, and aspirations!</p>
                         </div>
                     </div>
                 </div>
